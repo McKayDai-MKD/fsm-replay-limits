@@ -1,5 +1,7 @@
 # 状态机的存档到底能撑住多少次改动
 
+[![tests](https://github.com/McKayDai-MKD/fsm-replay-limits/actions/workflows/tests.yml/badge.svg)](https://github.com/McKayDai-MKD/fsm-replay-limits/actions/workflows/tests.yml) [![Python](https://img.shields.io/badge/python-3.9%20%7C%203.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://github.com/McKayDai-MKD/fsm-replay-limits/blob/main/pyproject.toml) [![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](https://github.com/McKayDai-MKD/fsm-replay-limits) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/McKayDai-MKD/fsm-replay-limits/blob/main/LICENSE)
+
 一个**实验仓库**，不是库。
 
 它要回答一个问题：把执行流程做成可序列化的状态机之后，代码改版时，暂停中的任务还能不能恢复。
