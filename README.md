@@ -104,6 +104,21 @@ LangChain 官方文档在讲向后兼容时写的是：
 - 不是「用 LangGraph 有风险」。上面那个问题在自研实现里同样存在，是**按结构定位存档**这个做法的共性限制。
 - 不是一个能拿去用的库。要用完整功能请参考 statepilot、Statewright 这类项目。
 
+## 同系列仓库
+
+每个仓库的主张各不相同，但共同的前提是：把决定权交给模型之前，先想清楚出了事谁负责。
+
+这一组仓库在回答同一件事：**智能体把多少决定权交出去，责任怎么跟上。** 每个仓库只管其中一段，可以单独使用。
+
+| 仓库 | 管哪一段 |
+|---|---|
+| [`agent-pitfalls`](https://github.com/McKayDai-MKD/agent-pitfalls) | 一定会撞上的故障集：结构化输出、截断、容量预估、并发诊断、状态恢复 |
+| [`agent-permission-guard`](https://github.com/McKayDai-MKD/agent-permission-guard) | 流程边界：模型想出来的流程能不能执行（许可校验） |
+| [`goal-loop-budget`](https://github.com/McKayDai-MKD/goal-loop-budget) | 什么时候停下来问人：达标循环与预算 |
+| [`fsm-replay-limits`](https://github.com/McKayDai-MKD/fsm-replay-limits)（本仓库） | 存档能撑住多少次改动：状态机存档与回放 |
+| [`rag-cited`](https://github.com/McKayDai-MKD/rag-cited) | 答案的责任：说得对不对、出处在哪、不知道就说不知道 |
+| [`copilot-mcp`](https://github.com/McKayDai-MKD/copilot-mcp) | 数据边界：一次工具调用能看到什么 |
+
 ## 许可
 
 MIT
